@@ -1,17 +1,18 @@
+#!/usr/bin/env python3
 
 import sys
 
-if len(sys.argv) == 2:
-    word = sys.argv[1]
-    result = ""
-
-    for letter in word:
-        if letter == "z":
-            result += "z"
-
-    if result:
-        print(result)
-    else:
-        print("none")
-else:
+if len(sys.argv) != 2:
     print("none")
+else:
+    count = 0
+
+    for letter in sys.argv[1]:
+        if letter == "z":
+            print("z", end="")
+            count += 1
+
+    if count == 0:
+        print("none")
+    else:
+        print()
